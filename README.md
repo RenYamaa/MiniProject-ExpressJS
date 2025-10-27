@@ -41,12 +41,12 @@ nodemon server.js
 
 Server will run at **http://localhost:3000/todos**
 
-## 🧪 API Endpoints (Test with Postman or Thunder Client)
+## 🧪 API Endpoints (You can test it with Postman or Thunder Client)
 
 This API provides endpoints for managing task data (todos).
 
 ### 1. [GET] /todos
-Membaca dan mengembalikan semua daftar tugas yang ada.
+Retrieve and return all existing tasks.
 
 | Method | URL | Desc |
 | :--- | :--- | :--- |
